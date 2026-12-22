@@ -13,7 +13,7 @@
 | ------------ | --------------------------------------- | ----------------------------------------------------- |
 | tim_don_giat | O(n)                                    | Phải duyệt cả danh sách để tìm mã đơn giặt |
 | loc_trung    | O(n)                                    | Vì phải duyệt cả danh sách để kiểm tra        |
-| goi_het      | O(1)                                    | Vì phải duyệt cả danh sách                      |
+| goi_het      | O(n)                                    | Vì phải duyệt cả danh sách                       |
 
 ## 4.2. Hàng đơn giặt chờ giặt
 
